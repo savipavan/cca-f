@@ -15,7 +15,7 @@ Model Context Protocol: Advanced Topics - https://anthropic.skilljar.com/model-c
 
 Cloud & Integration(optional)
 Claude with Amazon Bedrock (for AWS users) - https://anthropic.skilljar.com/claude-in-amazon-bedrock
-Claude with Google Cloud's Vertex AI (for GCP users) - https://anthropic.skilljar.com/claude-with-google-vertex
+Claude with Google Cloud's Vertex AI (for GCP users) - https://anthropic.skilljar.com/claude-with-google-vertex 
 
 What to Learn: CCA-F Domain Breakdown
 Here's how the courses map to the exam domains:
